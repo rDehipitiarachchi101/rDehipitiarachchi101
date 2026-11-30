@@ -1,9 +1,10 @@
 ## Hi, I'm Rison 👋
 
-
 CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building software that meets the physical world: depth cameras, IMUs, pose tracking, and the systems underneath them.
----
 
+🌐 **Portfolio: [rison.dehip.dev](https://rison.dehip.dev)**: project write-ups, demos, and what I learned building each one.
+
+---
 
 ### Currently building:
 
@@ -17,13 +18,15 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 
 ### Projects:
 
-| project | what it is |
-| --- | --- |
-| [Beats-MediaPipe](https://github.com/rDehipitiarachchi101/Beats-MediaPipe) | Real-time rider lean tracking in the browser with MediaPipe Pose |
-| [Beats-M5stack-tracking](https://github.com/rDehipitiarachchi101/Beats-M5stack-tracking) | ESP32-S3 IMU firmware with Madgwick filter, streamed over Wi-Fi (C++) |
-| [Ambient Health Coach](https://github.com/shasanw/cbc-hackathon) | WhatsApp health coach that texts personalized nudges written by Claude Haiku. Next.js + Supabase · CBC Hackathon |
-| Berlin Transit Sim | Discrete-event transit simulator in Java, rebuilt again as MySQL stored procedures |
-| [Leaf-Lore](https://github.com/rDehipitiarachchi101/Leaf-Lore) | Reading tracker where every session grows a leaf, scaled to how close you got to your goal (Java) |
+| project | what it is | write-up |
+| --- | --- | --- |
+| AccessAble | Computer vision for an iOS navigation app for blind and low-vision users (Swift, ARKit, Vision) · GT iOS Club | [read](https://rison.dehip.dev/projects/accessable/) |
+| [Beats-MediaPipe](https://github.com/rDehipitiarachchi101/Beats-MediaPipe) | Real-time rider lean tracking in the browser with MediaPipe Pose | [read](https://rison.dehip.dev/projects/lean-tracker/) |
+| [Beats-M5stack-tracking](https://github.com/rDehipitiarachchi101/Beats-M5stack-tracking) | ESP32-S3 IMU firmware with Madgwick filter, streamed over Wi-Fi (C++) | [read](https://rison.dehip.dev/projects/capsule-lean-sensor/) |
+| [Leaf-Lore](https://github.com/rDehipitiarachchi101/Leaf-Lore) | Reading tracker where every session grows a leaf, scaled to how close you got to your goal (Java, Spring Boot, PostgreSQL, React) | [read](https://rison.dehip.dev/projects/leaflore/) |
+| [PersonalMe](https://github.com/rDehipitiarachchi101/PersonalMe) | My portfolio site (Astro), deployed by a GitHub Actions pipeline that only ships after format, type, link and security checks pass | [visit](https://rison.dehip.dev) |
+| [Ambient Health Coach](https://github.com/shasanw/cbc-hackathon) | WhatsApp health coach that texts personalized nudges written by Claude Haiku. Next.js + Supabase · CBC Hackathon | |
+| Berlin Transit Sim | Discrete-event transit simulator in Java, rebuilt again as MySQL stored procedures | |
 
 ---
 
@@ -33,8 +36,8 @@ Python · Java · C++ · C · TypeScript · JavaScript · Swift · SQL
 
 SwiftUI · ARKit · MediaPipe · Next.js · React · Node.js · Tailwind · Supabase · PostgreSQL · MySQL · Firebase
 
-pandas · NumPy · CuPy · Docker · Git · Arduino · AWS (Certified Cloud Practitioner)
+pandas · NumPy · CuPy · Docker · Git · GitHub Actions · Arduino · AWS (Certified Cloud Practitioner)
 
 ---
 
-looking for a Summer 2027 internship · [rdehip@gatech.edu](mailto:rdehip@gatech.edu) · [linkedin](https://www.linkedin.com/in/rison-dehi/)
+looking for a Summer 2027 internship · [portfolio](https://rison.dehip.dev) · [rdehip@gatech.edu](mailto:rdehip@gatech.edu) · [linkedin](https://www.linkedin.com/in/rison-dehi/)
