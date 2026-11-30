@@ -1,8 +1,8 @@
-### hi, I'm Rison 👋
+### Hi, I'm Rison 👋
 
 CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building software that meets the physical world: depth cameras, IMUs, pose tracking, and the systems underneath them.
 
-### currently building
+### Currently building:
 
 **AccessAble**: iOS developer at GT iOS Club. AccessAble is a navigation app for blind and low-vision users, and I build its computer vision pipeline. It uses ARKit depth data to detect floors, obstacles, elevation hazards (step-ups, drop-offs) and people. It warns about people and vehicles heading into your path, and groups nearby people into crowds so the app isn't repeating itself out loud.
 
@@ -10,7 +10,7 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 
 **Previously**: ML research intern at Georgia State's Optoelectronics Lab. I ran a Random Forest model with pandas and GPU-accelerated CuPy on spectral absorption data from blood samples, found 20+ biomarkers for early detection of Ulcerative Colitis, and made the pipeline about 30% faster on the Galileo HPC cluster.
 
-### projects
+### Projects:
 
 | project | what it is |
 | --- | --- |
@@ -20,7 +20,7 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 | Berlin Transit Sim | Discrete-event transit simulator in Java, rebuilt again as MySQL stored procedures |
 | [Leaf-Lore](https://github.com/rDehipitiarachchi101/Leaf-Lore) | Reading tracker where every session grows a leaf, scaled to how close you got to your goal (Java) |
 
-### tools I reach for
+### Tools I reach for:
 
 Python · Java · C++ · C · TypeScript · JavaScript · Swift · SQL
 
