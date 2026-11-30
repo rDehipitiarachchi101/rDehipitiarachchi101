@@ -1,4 +1,4 @@
-###Hi, I'm Rison 👋
+## Hi, I'm Rison 👋
 
 
 CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building software that meets the physical world: depth cameras, IMUs, pose tracking, and the systems underneath them.
