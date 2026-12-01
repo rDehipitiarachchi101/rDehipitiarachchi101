@@ -25,7 +25,7 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 | [Beats-M5stack-tracking](https://github.com/rDehipitiarachchi101/Beats-M5stack-tracking) | ESP32-S3 IMU firmware with Madgwick filter, streamed over Wi-Fi (C++) | [read](https://rison.dehip.dev/projects/capsule-lean-sensor/) |
 | [Leaf-Lore](https://github.com/rDehipitiarachchi101/Leaf-Lore) | Reading tracker where every session grows a leaf, scaled to how close you got to your goal (Java, Spring Boot, PostgreSQL, React) | [read](https://rison.dehip.dev/projects/leaflore/) |
 | [PersonalMe](https://github.com/rDehipitiarachchi101/PersonalMe) | My portfolio site (Astro), deployed by a GitHub Actions pipeline that only ships after format, type, link and security checks pass | [visit](https://rison.dehip.dev) |
-| [Meal Quest (Ambient Health Coach)](https://github.com/shasanw/cbc-hackathon) | Built the WhatsApp channel (Twilio webhooks, nudges, quick replies) and helped write Sage, the AI coach (TypeScript, Claude) · team of 5 · CBC Hackathon, 5 hours | [read](https://rison.dehip.dev/projects/meal-quest/) |
+| [Meal Quest (Ambient Health Coach)](https://github.com/shasanw/cbc-hackathon) | Built the WhatsApp channel (Twilio webhooks, nudges, quick replies) and helped write Sage, the AI coach (TypeScript, Claude) · team of 5 · CBC Hackathon, 3 hours · [featured on NBC News](https://www.youtube.com/watch?v=I3NGtWZTGGg) | [read](https://rison.dehip.dev/projects/meal-quest/) |
 | Berlin Transit Sim | Discrete-event transit simulator in Java, rebuilt again as MySQL stored procedures | |
 
 ---
