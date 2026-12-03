@@ -20,7 +20,7 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 
 | project | what it is | write-up |
 | --- | --- | --- |
-| [AccessAble](https://github.com/gtiosclub/accessable) | Computer vision for an iOS navigation app for blind and low-vision users (Swift, ARKit, Vision) · GT iOS Club | [read](https://rison.dehip.dev/projects/accessable/) |
+| [AccessAble](https://github.com/gtiosclub/accessable) | Computer vision for an iOS navigation app for blind and low-vision users (Swift, ARKit, Vision) · GT iOS Club · Won Overall Best App, Fall 2026 Demo | [read](https://rison.dehip.dev/projects/accessable/) |
 | [Beats-MediaPipe](https://github.com/rDehipitiarachchi101/Beats-MediaPipe) | Real-time rider lean tracking in the browser with MediaPipe Pose | [read](https://rison.dehip.dev/projects/lean-tracker/) |
 | [Beats-M5stack-tracking](https://github.com/rDehipitiarachchi101/Beats-M5stack-tracking) | ESP32-S3 IMU firmware with Madgwick filter, streamed over Wi-Fi (C++) | [read](https://rison.dehip.dev/projects/capsule-lean-sensor/) |
 | [Leaf-Lore](https://github.com/rDehipitiarachchi101/Leaf-Lore) | Reading tracker where every session grows a leaf, scaled to how close you got to your goal (Java, Spring Boot, PostgreSQL, React) | [read](https://rison.dehip.dev/projects/leaflore/) |
