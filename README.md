@@ -8,9 +8,9 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 
 ### Currently building:
 
-**AccessAble**: iOS developer at GT iOS Club. AccessAble is a navigation app for blind and low-vision users, and I build its computer vision pipeline. It uses ARKit depth data to detect floors, obstacles, elevation hazards (step-ups, drop-offs) and people. It warns about people and vehicles heading into your path, and groups nearby people into crowds so the app isn't repeating itself out loud.
+**AccessAble** (Fall 2026, GT iOS Club): built the computer vision pipeline for an iOS navigation app for blind and low-vision users. It used ARKit depth data to detect floors, obstacles, elevation hazards (step-ups, drop-offs) and people, warned about people and vehicles heading into your path, and grouped nearby people into crowds. The app won **Overall Best App** at the club's Fall 2026 Demo.
 
-**Animal Lab @ GT (BEATS)**: BEATS is an electronically augmented bareback pad for therapy using equine movement. I built an on-device rider lean tracker with MediaPipe Pose Landmarker that runs in the browser on Mac and Android, with calibration and CSV export. I also programmed the M5Stack Capsule (ESP32-S3) IMU in C++, running a Madgwick orientation filter at 100 Hz and streaming roll, pitch and yaw over Wi-Fi at 50 Hz.
+**[Animal Lab @ GT](https://animallab.cc.gatech.edu/people) (BEATS)**: BEATS is an electronically augmented bareback pad for therapy using equine movement. I built an on-device rider lean tracker with MediaPipe Pose Landmarker that runs in the browser on Mac and Android, with calibration and CSV export. I also programmed the M5Stack Capsule (ESP32-S3) IMU in C++, running a Madgwick orientation filter at 100 Hz and streaming roll, pitch and yaw over Wi-Fi at 50 Hz.
 
 **Previously**: ML research intern at Georgia State's Optoelectronics Lab. I ran a Random Forest model with pandas and GPU-accelerated CuPy on spectral absorption data from blood samples, found 20+ biomarkers for early detection of Ulcerative Colitis, and made the pipeline about 30% faster on the Galileo HPC cluster.
 
