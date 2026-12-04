@@ -6,7 +6,7 @@ CS junior at Georgia Tech (B.S. May 2028). Based in Atlanta. I like building sof
 
 ---
 
-### Currently building:
+### Recent work:
 
 **AccessAble** (Fall 2026, GT iOS Club): built the computer vision pipeline for an iOS navigation app for blind and low-vision users. It used ARKit depth data to detect floors, obstacles, elevation hazards (step-ups, drop-offs) and people, warned about people and vehicles heading into your path, and grouped nearby people into crowds. The app won **Overall Best App** at the club's Fall 2026 Demo.
 
